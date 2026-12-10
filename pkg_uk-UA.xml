@@ -18,6 +18,8 @@
 		<folder type="language" client="site" id="uk-UA">language/uk-UA</folder>
 		<folder type="language" client="administrator" id="uk-UA">administrator/language/uk-UA</folder>
 		<folder type="language" client="api" id="uk-UA">api/language/uk-UA</folder>
+		<!-- Keep the module source in the administrator language folder synced by Joomla core-translations. -->
+		<folder type="module" client="administrator" id="mod_joomla_ukraine">administrator/language/uk-UA/extensions/mod_joomla_ukraine</folder>
 	</files>
 	<updateservers>
 		<server type="collection" priority="1" name="Accredited Joomla! Translations">https://update.joomla.org/language/translationlist_6.xml</server>

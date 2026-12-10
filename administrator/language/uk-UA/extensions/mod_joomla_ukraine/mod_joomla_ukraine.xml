@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="module" client="administrator" method="upgrade">
+    <name>Joomla! Україна</name>
+    <author>Joomla! Ukraine</author>
+    <authorUrl>https://joomla-ua.org/</authorUrl>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>Посилання на ресурси спільноти Joomla! Україна в розділі «Допомога».</description>
+    <namespace path="src">JoomlaUkraine\Module\Community</namespace>
+    <scriptfile>script.php</scriptfile>
+    <files>
+        <folder module="mod_joomla_ukraine">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+</extension>
